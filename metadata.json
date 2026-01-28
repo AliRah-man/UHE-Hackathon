@@ -1,0 +1,5 @@
+{
+  "name": "Project Aegis",
+  "description": "Intelligent, Human-in-the-Loop AI Safety Guardrail demonstrating constructive refusal and active learning loops.",
+  "requestFramePermissions": []
+}
